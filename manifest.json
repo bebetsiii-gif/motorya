@@ -2,12 +2,11 @@
   "background_color": "#ffffff",
   "dir": "ltr",
   "display": "standalone",
-  "name": "MOTORYA-Motorcycle Care &amp; Learning App",
+ "name": "MOTORYA-Motorcycle Care & Learning App",
   "orientation": "any",
-  "scope": "/",
-  "short_name": "MOTORYA",
-  "start_url": "/",
+  "scope": "./",
+"start_url": "./",
+"id": "./",
   "theme_color": "#ffffff",
-  "id": "/motorya/",
-  "description": "MOTORYA – Your Ride Companion adalah aplikasi pendamping perjalanan yang dirancang untuk memberikan pengalaman penggunaan yang mudah, praktis, dan nyaman melalui perangkat Android."
+   "description": "MOTORYA – Your Ride Companion adalah aplikasi pendamping perjalanan yang dirancang untuk memberikan pengalaman penggunaan yang mudah, praktis, dan nyaman melalui perangkat Android."
 }

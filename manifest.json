@@ -8,5 +8,19 @@
 "start_url": "./",
 "id": "./",
   "theme_color": "#ffffff",
-   "description": "MOTORYA – Your Ride Companion adalah aplikasi pendamping perjalanan yang dirancang untuk memberikan pengalaman penggunaan yang mudah, praktis, dan nyaman melalui perangkat Android."
+   "description": "MOTORYA – Your Ride Companion adalah aplikasi pendamping perjalanan yang dirancang untuk memberikan pengalaman penggunaan yang mudah, praktis, dan nyaman melalui perangkat Android.",
+  "icons": [
+  {
+    "src": "./motorya-pwa-icon-192.png",
+    "sizes": "192x192",
+    "type": "image/png",
+    "purpose": "any"
+  },
+  {
+    "src": "./motorya-pwa-icon-512.png",
+    "sizes": "512x512",
+    "type": "image/png",
+         "purpose": "any"
+    }
+  ]
 }
